@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grass Palm Look-Alike Reference Table | Palms vs Grasses vs Cordyline</title>
+<style>
+  :root {
+    --bg: #f7f6f2;
+    --card-bg: #ffffff;
+    --ink: #1f2a24;
+    --muted: #5c6b62;
+    --accent: #2f6b4f;
+    --accent-light: #e6f0ea;
+    --border: #dde3de;
+    --true-palm: #2f6b4f;
+    --not-palm: #a15c2a;
+    --grass: #4a7fb5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  header {
+    background: var(--accent);
+    color: #fff;
+    padding: 2.2rem 1.5rem 1.6rem;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 0.4rem;
+    font-size: 1.6rem;
+  }
+  header p {
+    margin: 0;
+    color: #dcefe3;
+    font-size: 0.95rem;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  .callout {
+    background: var(--accent-light);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1rem 1.2rem;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+  }
+  .callout strong { color: var(--accent); }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 1.5rem 0 1rem;
+    align-items: center;
+  }
+  .controls input[type="text"] {
+    flex: 1;
+    min-width: 200px;
+    padding: 0.55rem 0.8rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+  .filter-btn {
+    padding: 0.45rem 0.8rem;
+    border: 1px solid var(--border);
+    background: #fff;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    color: var(--muted);
+  }
+  .filter-btn.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--card-bg);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.88rem;
+    min-width: 900px;
+  }
+  th, td {
+    padding: 0.65rem 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: #eef3ef;
+    position: sticky;
+    top: 0;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  th:hover { background: var(--accent-light); }
+  th::after { content: " ⇅"; color: var(--muted); font-size: 0.75rem; }
+  tr:hover { background: #fafbfa; }
+  .tag {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #fff;
+    white-space: nowrap;
+  }
+  .tag.true-palm { background: var(--true-palm); }
+  .tag.not-palm { background: var(--not-palm); }
+  .tag.grass { background: var(--grass); }
+  section.faq {
+    margin-top: 2.5rem;
+  }
+  section.faq h2 {
+    font-size: 1.25rem;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 0.4rem;
+  }
+  details {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-bottom: 0.6rem;
+    padding: 0.7rem 1rem;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+  details p {
+    margin: 0.6rem 0 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  footer {
+    max-width: 1100px;
+    margin: 2rem auto 3rem;
+    padding: 0 1.5rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .count {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Grass Palm Look-Alike Reference Table</h1>
+  <p>A sortable, filterable lookup of plants commonly sold or labeled as "grass palm" — cross-referenced by true botanical family, structure, and growing needs.</p>
+</header>
+
+<main>
+
+  <div class="callout">
+    <strong>Quick Reference:</strong> "Grass palm" is not a botanical category — it's a marketing/common name applied to any plant with narrow, arching, palm-shaped foliage. True palms belong to <strong>Arecaceae</strong>; true grasses belong to <strong>Poaceae</strong>; the most common "grass palm" substitute, Cordyline, belongs to <strong>Asparagaceae</strong>. None of these three families are related. Use the table below to check any specific plant's real classification before buying it as a "palm."
+  </div>
+
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search by name, family, or trait…">
+    <button class="filter-btn active" data-filter="all">All (20)</button>
+    <button class="filter-btn" data-filter="true-palm">True Palms</button>
+    <button class="filter-btn" data-filter="not-palm">Palm-Like Non-Grasses</button>
+    <button class="filter-btn" data-filter="grass">True/Ornamental Grasses</button>
+  </div>
+
+  <div class="count" id="resultCount">Showing 20 of 20 entries</div>
+
+  <div class="table-wrap">
+    <table id="refTable">
+      <thead>
+        <tr>
+          <th data-key="name">Common Name</th>
+          <th data-key="botanicalName">Botanical Name</th>
+          <th data-key="family">Family</th>
+          <th data-key="category">Category</th>
+          <th data-key="trunk">Trunk?</th>
+          <th data-key="leafShape">Leaf Shape</th>
+          <th data-key="lightIndoor">Light (Indoor)</th>
+          <th data-key="matureHeight">Mature Height</th>
+          <th data-key="hardiness">Hardiness Zone</th>
+          <th data-key="commonUse">Common Use</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+
+  <section class="faq">
+    <h2>Troubleshooting & FAQ</h2>
+
+    <details>
+      <summary>The tag on my plant says "palm" but the table lists it under a different family — is that a mistake?</summary>
+      <p>No. Retail and nursery labels use "grass palm," "palm grass," or similar names based on how the plant looks, not its actual taxonomy. Check the "Botanical Name" and "Family" columns above for the scientific classification, which is unaffected by the common label on the pot.</p>
+    </details>
+
+    <details>
+      <summary>How do I tell a true palm from a look-alike without lab testing?</summary>
+      <p>Check three things: (1) Does it have a single woody trunk, or does it grow in a clump from the base? (2) Do leaves emerge from one central crown, or from multiple points at ground level? (3) Does it flower/fruit from the crown? True palms answer trunk = yes, crown leaves = yes, crown flowering = yes. Most "grass palm" substitutes fail at least one of these.</p>
+    </details>
+
+    <details>
+      <summary>Why do Cordyline, Dracaena, and Yucca keep showing up together?</summary>
+      <p>All three are in or near the Asparagaceae family and share the same rosette-of-strap-leaves growth form that visually reads as "palm-like" to most buyers, which is why they're the most common non-palm plants marketed under palm-adjacent names.</p>
+    </details>
+
+    <details>
+      <summary>Can any of the "true grass" entries actually be grown as a palm substitute outdoors?</summary>
+      <p>Yes — ornamental grasses like Pampas Grass or Fountain Grass are often planted alongside palms or cordylines specifically to fill the same visual role (height, texture, movement) in landscaping beds, even though botanically they're unrelated to both palms and cordylines.</p>
+    </details>
+
+    <details>
+      <summary>Which of these are safe to grow indoors in low light?</summary>
+      <p>Filter the table to "Palm-Like Non-Grasses" and sort by Light (Indoor) — most Dracaena, Cordyline, and Sansevieria varieties tolerate medium-to-low indoor light, while true palms like Areca and Kentia need brighter indirect light to maintain full form.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  Data compiled from and expanded on this guide: <a href="https://greeneryinside.com/grass-palm/">Grass Palm Explained: 5+ Facts Every Plant Lover Should Know</a>, cross-referenced with standard botanical family classifications for 20 commonly confused species.
+</footer>
+
+<script>
+const data = [
+  { name: "Areca Palm", botanicalName: "Dypsis lutescens", family: "Arecaceae", category: "true-palm", categoryLabel: "True Palm", trunk: "Yes (multi-cane)", leafShape: "Pinnate (feather)", lightIndoor: "Bright indirect", matureHeight: "6–10 ft (indoor)", hardiness: "Zone 10–11", commonUse: "Indoor accent" },
+  { name: "Kentia Palm", botanicalName: "Howea forsteriana", family: "Arecaceae", category: "true-palm", categoryLabel: "True Palm", trunk: "Yes, single", leafShape: "Pinnate (feather)", lightIndoor: "Low–medium indirect", matureHeight: "8–12 ft (indoor)", hardiness: "Zone 9–11", commonUse: "Low-light interiors" },
+  { name: "Parlor Palm", botanicalName: "Chamaedorea elegans", family: "Arecaceae", category: "true-palm", categoryLabel: "True Palm", trunk: "Yes, thin/cane", leafShape: "Pinnate (feather)", lightIndoor: "Low indirect", matureHeight: "2–6 ft", hardiness: "Zone 10–11", commonUse: "Tabletop/office" },
+  { name: "Pygmy Date Palm", botanicalName: "Phoenix roebelenii", family: "Arecaceae", category: "true-palm", categoryLabel: "True Palm", trunk: "Yes, single", leafShape: "Pinnate (feather)", lightIndoor: "Bright direct/indirect", matureHeight: "6–10 ft", hardiness: "Zone 9–11", commonUse: "Patio/landscape accent" },
+  { name: "Windmill Palm", botanicalName: "Trachycarpus fortunei", family: "Arecaceae", category: "true-palm", categoryLabel: "True Palm", trunk: "Yes, fibrous single", leafShape: "Palmate (fan)", lightIndoor: "Full sun (outdoor)", matureHeight: "10–40 ft", hardiness: "Zone 7–11", commonUse: "Cold-hardy landscaping" },
+  { name: "Red Star Cordyline", botanicalName: "Cordyline australis 'Red Star'", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass", trunk: "Cane-like stem", leafShape: "Strap/sword", lightIndoor: "Bright indirect", matureHeight: "3–6 ft", hardiness: "Zone 9–11", commonUse: "Container/border accent" },
+  { name: "Red Sensation Cordyline", botanicalName: "Cordyline fruticosa 'Red Sensation'", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass", trunk: "Cane-like stem", leafShape: "Broad strap", lightIndoor: "Bright indirect", matureHeight: "3–5 ft", hardiness: "Zone 10–11", commonUse: "Tropical accent color" },
+  { name: "Green Cordyline (Ti Plant)", botanicalName: "Cordyline fruticosa", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass", trunk: "Cane-like stem", leafShape: "Broad strap", lightIndoor: "Medium–bright indirect", matureHeight: "4–10 ft", hardiness: "Zone 10–12", commonUse: "Hedge/screen" },
+  { name: "Spineless Yucca", botanicalName: "Yucca elephantipes", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass", trunk: "Woody, thick", leafShape: "Sword/rosette", lightIndoor: "Bright direct", matureHeight: "6–15 ft (indoor)", hardiness: "Zone 9–11", commonUse: "Statement/architectural" },
+  { name: "Snake Plant", botanicalName: "Dracaena trifasciata", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass", trunk: "None (rhizomatous)", leafShape: "Upright blade", lightIndoor: "Low–bright, tolerant", matureHeight: "1–4 ft", hardiness: "Zone 9–11", commonUse: "Low-maintenance indoor" },
+  { name: "Dracaena Marginata", botanicalName: "Dracaena marginata", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass", trunk: "Thin cane", leafShape: "Narrow strap", lightIndoor: "Medium–bright indirect", matureHeight: "6–10 ft (indoor)", hardiness: "Zone 10–12", commonUse: "Corner floor plant" },
+  { name: "Ponytail Palm", botanicalName: "Beaucarnea recurvata", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass (misnomer)", trunk: "Bulbous caudex", leafShape: "Curly strap", lightIndoor: "Bright direct", matureHeight: "3–6 ft (indoor)", hardiness: "Zone 9–11", commonUse: "Novelty/desk accent" },
+  { name: "Sago Palm", botanicalName: "Cycas revoluta", family: "Cycadaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass (misnomer)", trunk: "Short, thick", leafShape: "Pinnate (feather)", lightIndoor: "Bright indirect", matureHeight: "3–10 ft", hardiness: "Zone 8–11", commonUse: "Formal landscaping" },
+  { name: "Traveler's Palm", botanicalName: "Ravenala madagascariensis", family: "Strelitziaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass (misnomer)", trunk: "Yes, fan-based", leafShape: "Paddle, fan-arranged", lightIndoor: "Full sun (outdoor)", matureHeight: "15–30 ft", hardiness: "Zone 10–11", commonUse: "Tropical statement tree" },
+  { name: "Spider Plant", botanicalName: "Chlorophytum comosum", family: "Asparagaceae", category: "not-palm", categoryLabel: "Palm-Like Non-Grass", trunk: "None", leafShape: "Narrow arching blade", lightIndoor: "Medium indirect", matureHeight: "1–2 ft", hardiness: "Zone 9–11", commonUse: "Hanging basket" },
+  { name: "Pampas Grass", botanicalName: "Cortaderia selloana", family: "Poaceae", category: "grass", categoryLabel: "True Grass", trunk: "None", leafShape: "Fine blade, arching", lightIndoor: "Full sun (outdoor only)", matureHeight: "6–10 ft", hardiness: "Zone 7–11", commonUse: "Landscape backdrop" },
+  { name: "Fountain Grass", botanicalName: "Pennisetum alopecuroides", family: "Poaceae", category: "grass", categoryLabel: "True Grass", trunk: "None", leafShape: "Fine blade, arching", lightIndoor: "Full sun (outdoor only)", matureHeight: "2–4 ft", hardiness: "Zone 5–9", commonUse: "Border/mass planting" },
+  { name: "Zebra Grass", botanicalName: "Miscanthus sinensis 'Zebrinus'", family: "Poaceae", category: "grass", categoryLabel: "True Grass", trunk: "None", leafShape: "Broad blade, banded", lightIndoor: "Full sun (outdoor only)", matureHeight: "5–7 ft", hardiness: "Zone 5–9", commonUse: "Ornamental focal clump" },
+  { name: "Lemongrass", botanicalName: "Cymbopogon citratus", family: "Poaceae", category: "grass", categoryLabel: "True Grass", trunk: "None", leafShape: "Narrow blade", lightIndoor: "Full sun (outdoor/pot)", matureHeight: "3–4 ft", hardiness: "Zone 9–11", commonUse: "Culinary/edging" },
+  { name: "Dwarf Fountain Grass", botanicalName: "Pennisetum alopecuroides 'Little Bunny'", family: "Poaceae", category: "grass", categoryLabel: "True Grass", trunk: "None", leafShape: "Fine blade, compact", lightIndoor: "Full sun (outdoor only)", matureHeight: "1–1.5 ft", hardiness: "Zone 5–9", commonUse: "Container/small border" }
+];
+
+const tbody = document.getElementById('tableBody');
+const resultCount = document.getElementById('resultCount');
+let currentFilter = 'all';
+let currentSearch = '';
+let sortKey = null;
+let sortAsc = true;
+
+function tagClass(cat) {
+  return cat;
+}
+
+function render() {
+  let rows = data.filter(d => currentFilter === 'all' || d.category === currentFilter);
+  if (currentSearch) {
+    const q = currentSearch.toLowerCase();
+    rows = rows.filter(d =>
+      d.name.toLowerCase().includes(q) ||
+      d.botanicalName.toLowerCase().includes(q) ||
+      d.family.toLowerCase().includes(q) ||
+      d.categoryLabel.toLowerCase().includes(q) ||
+      d.commonUse.toLowerCase().includes(q)
+    );
+  }
+  if (sortKey) {
+    rows.sort((a, b) => {
+      const av = (a[sortKey] || '').toString().toLowerCase();
+      const bv = (b[sortKey] || '').toString().toLowerCase();
+      if (av < bv) return sortAsc ? -1 : 1;
+      if (av > bv) return sortAsc ? 1 : -1;
+      return 0;
+    });
+  }
+  resultCount.textContent = `Showing ${rows.length} of ${data.length} entries`;
+  tbody.innerHTML = rows.map(d => `
+    <tr>
+      <td>${d.name}</td>
+      <td><em>${d.botanicalName}</em></td>
+      <td>${d.family}</td>
+      <td><span class="tag ${tagClass(d.category)}">${d.categoryLabel}</span></td>
+      <td>${d.trunk}</td>
+      <td>${d.leafShape}</td>
+      <td>${d.lightIndoor}</td>
+      <td>${d.matureHeight}</td>
+      <td>${d.hardiness}</td>
+      <td>${d.commonUse}</td>
+    </tr>
+  `).join('');
+}
+
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    render();
+  });
+});
+
+document.getElementById('search').addEventListener('input', (e) => {
+  currentSearch = e.target.value;
+  render();
+});
+
+document.querySelectorAll('th[data-key]').forEach(th => {
+  th.addEventListener('click', () => {
+    const key = th.dataset.key;
+    if (sortKey === key) { sortAsc = !sortAsc; } else { sortKey = key; sortAsc = true; }
+    render();
+  });
+});
+
+render();
+</script>
+
+</body>
+</html>
